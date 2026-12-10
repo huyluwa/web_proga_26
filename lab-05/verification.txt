@@ -1,0 +1,30 @@
+WARNING:root:GET 404 user_not_found
+test_crud_persists_to_sqlite (test_api.ApiTests.test_crud_persists_to_sqlite) ... ok
+WARNING:root:POST 422 validation_error
+WARNING:root:POST 409 email_in_use
+WARNING:root:POST 400 invalid_json
+WARNING:root:POST 415 unsupported_media_type
+WARNING:root:POST 413 body_too_large
+WARNING:root:GET 400 invalid_id
+WARNING:root:GET 404 route_not_found
+WARNING:root:PATCH 405 method_not_allowed
+test_errors_and_boundary (test_api.ApiTests.test_errors_and_boundary) ... ok
+test_health_and_openapi (test_api.ApiTests.test_health_and_openapi) ... ok
+test_internal_error_logged (test_api.ApiTests.test_internal_error_logged) ... ok
+test_create_normalizes_and_calls_repository (test_service.ServiceTests.test_create_normalizes_and_calls_repository) ... ok
+test_duplicate_email_on_create_and_update (test_service.ServiceTests.test_duplicate_email_on_create_and_update) ... ok
+test_invalid_ages_never_reach_repository (test_service.ServiceTests.test_invalid_ages_never_reach_repository) ... ok
+test_invalid_shape_and_unknown_fields (test_service.ServiceTests.test_invalid_shape_and_unknown_fields) ... ok
+test_missing_user (test_service.ServiceTests.test_missing_user) ... ok
+test_upper_boundary (test_service.ServiceTests.test_upper_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.488s
+
+OK
+
+Line coverage (handler, service and repository)
+handler.py: 115/120 (95.8%)
+service.py: 62/62 (100.0%)
+repository.py: 43/44 (97.7%)
+Total: 220/226 (97.3%)

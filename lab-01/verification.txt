@@ -1,0 +1,4 @@
+GET /health -> 200
+GET / -> 200
+HEAD /health -> 200
+GET /missing -> 404

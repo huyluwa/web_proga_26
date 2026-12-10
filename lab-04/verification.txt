@@ -1,0 +1,32 @@
+GET / -> 200 | HTTP server
+GET /health -> 200 | Liveness
+GET /openapi.json -> 200 | OpenAPI document
+GET /users -> 200 | Empty list
+POST /users -> 201 | Create at minimum age
+GET /users/1 -> 200 | Read by ID
+GET /users -> 200 | Nonempty list
+HEAD /users/1 -> 200 | Headers only
+POST /users -> 409 | Duplicate email with different case
+POST /users -> 400 | Malformed JSON
+POST /users -> 400 | Invalid UTF-8
+POST /users -> 411 | Missing Content-Length
+POST /users -> 415 | Wrong content type
+POST /users -> 413 | Exceeds body limit
+POST /users -> 422 | Missing, malformed and out-of-range fields
+POST /users -> 422 | Boolean is rejected as age
+POST /users -> 422 | Below minimum age
+GET /users/0 -> 400 | Invalid path ID
+GET /users/9223372036854775808 -> 400 | ID exceeds int64
+GET /users/999 -> 404 | User missing
+GET /missing -> 404 | Route missing
+DELETE /users -> 405 | Method rejected on collection
+PUT /users/1 -> 422 | Incomplete replacement
+PUT /users/1 -> 200 | Full replacement at maximum age
+POST /users -> 201 | Create second user
+PUT /users/1 -> 409 | Email conflict during update
+GET /users -> 500 | Internal database error
+GET /users/1 -> 200 | SQLite survives server restart
+DELETE /users/1 -> 204 | Delete with empty body
+GET /users/1 -> 404 | Read after delete
+DELETE /users/1 -> 404 | Delete missing user
+Server log verified for 422 and 500.

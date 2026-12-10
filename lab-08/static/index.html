@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Профиль пользователя</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Профиль пользователя</h1>
+      <a href="/api/openapi.json">Спецификация API</a>
+    </header>
+    <div class="forms">
+      <form id="register">
+        <h2>Регистрация</h2>
+        <label>Имя <input name="name" required minlength="2" maxlength="80" autocomplete="name"></label>
+        <label>Email <input name="email" type="email" required autocomplete="email"></label>
+        <label>Возраст <input name="age" type="number" required min="18" max="120" step="1"></label>
+        <label>Пароль <input name="password" type="password" required minlength="12" maxlength="128" autocomplete="new-password"></label>
+        <button>Создать профиль</button>
+      </form>
+      <form id="login">
+        <h2>Вход</h2>
+        <label>Email <input name="email" type="email" required autocomplete="username"></label>
+        <label>Пароль <input name="password" type="password" required minlength="12" maxlength="128" autocomplete="current-password"></label>
+        <button>Войти</button>
+      </form>
+    </div>
+    <section>
+      <h2>Сессия</h2>
+      <button id="profile">Посмотреть профиль</button>
+      <button id="logout" class="secondary">Выйти</button>
+      <pre id="result" aria-live="polite"></pre>
+    </section>
+  </main>
+</body>
+</html>

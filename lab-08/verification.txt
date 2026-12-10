@@ -1,0 +1,10 @@
+test_origin_allowlist_and_access_control (test_security.SecurityTests.test_origin_allowlist_and_access_control) ... WARNING:root:POST 403 origin_forbidden
+WARNING:root:GET 401 unauthenticated
+ok
+test_punctuation_remains_data_in_parameterized_queries (test_security.SecurityTests.test_punctuation_remains_data_in_parameterized_queries) ... ok
+test_secure_cookie_and_public_location (test_security.SecurityTests.test_secure_cookie_and_public_location) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.876s
+
+OK

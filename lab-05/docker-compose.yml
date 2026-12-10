@@ -1,0 +1,15 @@
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      APP_HOST: 0.0.0.0
+      APP_PORT: "8080"
+      DB_PATH: /data/users.sqlite3
+      LOG_LEVEL: INFO
+    volumes:
+      - users-data:/data
+
+volumes:
+  users-data:

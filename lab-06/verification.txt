@@ -1,0 +1,19 @@
+test_create_login_read_update_delete_and_invalidate_session (test_auth.AuthTests.test_create_login_read_update_delete_and_invalidate_session) ... WARNING:root:GET 401 unauthenticated
+WARNING:root:GET 401 unauthenticated
+ok
+test_expiry_logout_and_private_profiles (test_auth.AuthTests.test_expiry_logout_and_private_profiles) ... WARNING:root:GET 403 forbidden
+WARNING:root:DELETE 403 forbidden
+WARNING:root:GET 401 unauthenticated
+WARNING:root:GET 401 unauthenticated
+ok
+test_incorrect_password_duplicate_email_and_foreign_origin (test_auth.AuthTests.test_incorrect_password_duplicate_email_and_foreign_origin) ... WARNING:root:POST 409 email_in_use
+WARNING:root:POST 401 invalid_credentials
+WARNING:root:POST 403 origin_forbidden
+ok
+test_migration_preserves_existing_users (test_auth.AuthTests.test_migration_preserves_existing_users) ... ok
+test_password_and_session_tokens_are_not_stored_in_plaintext (test_auth.AuthTests.test_password_and_session_tokens_are_not_stored_in_plaintext) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 2.184s
+
+OK

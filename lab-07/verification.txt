@@ -1,0 +1,21 @@
+test_concurrent_spending_is_atomic (test_transfers.TransferTests.test_concurrent_spending_is_atomic) ... WARNING:root:POST 409 insufficient_funds
+ok
+test_profile_with_ledger_is_retained (test_transfers.TransferTests.test_profile_with_ledger_is_retained) ... WARNING:root:DELETE 409 transfer_history_exists
+ok
+test_rolls_back_both_balances_when_ledger_write_fails (test_transfers.TransferTests.test_rolls_back_both_balances_when_ledger_write_fails) ... ok
+test_validation_wallet_and_missing_recipient (test_transfers.TransferTests.test_validation_wallet_and_missing_recipient) ... WARNING:root:POST 401 unauthenticated
+WARNING:root:POST 422 validation_error
+WARNING:root:POST 422 validation_error
+WARNING:root:POST 404 user_not_found
+WARNING:root:POST 403 origin_forbidden
+ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 2.535s
+
+OK
+20 000 transfers. Same query with and without the recipient index.
+Without index: SCAN transfers; mean 0.247 ms
+With index: SEARCH transfers USING INDEX transfers_recipient_idx (recipient_id=?); mean 0.054 ms
+N+1 example: 101 SELECT statements for 50 rows
+API history: one SELECT with two JOINs for 50 rows

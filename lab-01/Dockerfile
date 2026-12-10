@@ -1,0 +1,6 @@
+FROM python:3.14-slim
+WORKDIR /app
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
+COPY main.py ./
+EXPOSE 8080
+CMD ["python", "main.py"]
