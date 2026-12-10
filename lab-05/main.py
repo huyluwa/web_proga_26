@@ -4,6 +4,7 @@ from functools import partial
 from http.server import ThreadingHTTPServer
 from pathlib import Path
 
+
 from handler import UserHandler
 from repository import UserRepository
 from service import UserService
